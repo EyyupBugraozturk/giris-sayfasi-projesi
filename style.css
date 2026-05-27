@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: darkgrey;
+}
+
+.signup-form{
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    background: url(img/arka\ plan\ resimi.jpg);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    overflow: hidden;
+}
+/* postion : absolute */
+/* Bu kod, elementi normal sayfa akışından koparır ve ona der ki: "Artık yukarıdaki, aşağıdaki diğer elementleri umursama. Sen bağımsız bir kutusun, seni koordinatlarla istediğim yere konumlandıracağım." */
+/* top:%50 */
+/* left:50% */
+/* top: 50%; ve left: 50%; (Köşeyi Ortala)
+Elementi bağımsız yaptıktan sonra yön veriyoruz:
+top: 50%; -> Kutunun üst kenarını ekranın tam ortasına indirir.
+left: 50%; -> Kutunun sol kenarını ekranın tam ortasına çeker. */
+/* trasfrom:traslate(-50%,-50%) */
+/* -50% (İlk değer - Yatay): Kendi genişliğinin yarısı kadar sola kay.
+-50% (İkinci değer - Dikey): Kendi yüksekliğinin yarısı kadar yukarı kay.
+Böylece kutunun sol üst köşesi değil, tam merkezi ekranın geometrik olarak %50 %50 orta noktasına oturmuş olur. */
+
+.signup-form h1{
+    color: beige;
+    font-size: 40px;
+    margin-top: 100px;
+}
+
+.signup-form input{
+    display: block;
+    /* normalde display block demediğimizde bunlar yan yana gelir input etiketleri inline etiketlerdir. display block dediğimizde input etiketleri alt alta hizalanır.*/
+    width: 100%;
+    padding: 0 16px;
+    /* üstten altan 0  sağdan soldan 16 */
+    height: 44px;
+    text-align: center;
+    box-sizing: border-box;
+    /* tüm inputlar eşit konuma geldi */
+    border: none;
+    /* inputun altındaki çizgileri kaldırır. */
+}
+
+.txt{
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.signup-btn{
+    margin-top: 60px;
+    margin-bottom: 20px;
+    background:#F4AE52;
+    color: aqua;
+    border-radius: 44px;
+    cursor: pointer;
+    /* bir web sitesinde farenin imlecini bir elementin (buton, link, resim vb.) üzerine getirdiğinde, o ok işaretinin tıklanabilir anlamına gelen "El" işaretine (👆) dönüşmesini sağlar. */
+    transition: 0.3s;
+    display: block; 
+}
+
+.signup-btn:hover{
+    transform: scale(0.96);
+    background: #fff;
+    color: #538fef;
+}
+
+.signup-form a{
+text-decoration: none;
+color: #fff;
+font-size: 14px;
+padding: 10px;
+transition: 0.3s ;
+display: block;
+}
+
+.signup-form a:hover{
+    color: #041bef;
+}
